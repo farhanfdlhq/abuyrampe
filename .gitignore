@@ -1,0 +1,9 @@
+# foto asli & bahan kerja, tidak perlu di server
+produk/
+logo/
+.agents/
+skills-lock.json
+*.zip
+# rahasia
+.env
+.env.*

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abuyrampe.my.id/sitemap.xml
